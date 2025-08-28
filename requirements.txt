@@ -1,0 +1,18 @@
+# Let pip auto-resolve compatible versions
+crewai==0.130.0
+crewai-tools==0.47.1
+
+# FastAPI ecosystem
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+python-multipart
+
+# Other essentials
+openai  # Let CrewAI/litellm determine the version
+python-dotenv
+PyMuPDF
+
+# Optional: Add back specific packages if needed after successful install
+# numpy
+# pandas
+# pillow
